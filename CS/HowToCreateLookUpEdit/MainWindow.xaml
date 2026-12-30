@@ -39,6 +39,7 @@
                 <dxmvvm:EventToCommand EventName="ProcessNewValue" 
                                        Command="{Binding ShowProductFormCommand}" 
                                        PassEventArgsToCommand="True" 
+                                       MarkRoutedEventsAsHandled="True"
                                        SourceName="lookUpEdit">
                     <dxmvvm:EventToCommand.EventArgsConverter>
                         <local:ProductListValueConverter/>
